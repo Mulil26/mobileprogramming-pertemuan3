@@ -1,0 +1,11 @@
+{
+    "java.import.gradle.java.home": "C:\\Program Files\\Java\\jre1.8.0_291",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-1.8",
+            "path": "C:\\Program Files\\Java\\jre1.8.0_291",
+            "default": true
+        }
+        
+    ]
+}
