@@ -20,7 +20,7 @@ class _ProdukDetailState extends State<ProdukDetail> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text('Detail Produk')),
-      body: Column(
+      body: Column(crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text("Kode Produk : " + widget.kodeproduk),
           Text("Nama Produk : ${widget.namaproduk}"),
